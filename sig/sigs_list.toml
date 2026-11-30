@@ -4100,8 +4100,8 @@ gitee_email = "zhaowenguang2@huawei.com"
 
 
 [sig.leader]
-gitee_id = "https://gitee.com/xiaojian_ide"
-gitee_email = "xiaojian756@huawei.com"
+gitee_id = "https://gitee.com/developertc"
+gitee_email = "tangchun@huawei.com"
 [[sig]]
 sig_name = "sig_infrastructure"
 description = "负责构建围绕OpenHarmony构建工业专属操作系统和软硬件生态相关的架构设计、评审、决策及开发"
